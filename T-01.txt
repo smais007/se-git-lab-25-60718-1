@@ -1,0 +1,13 @@
+
+Card Serial: T-01
+Card Title: Admin Registration
+User Role: Admin
+
+User Story:
+As an Admin, I want to register an account using my name, email, and password, so that I can securely access the online bus ticket management system.
+
+Acceptance Criteria:
+1. A registration form is available.
+2. Name, email, and password are required.
+3. Email format is validated, and duplicate email addresses are rejected.
+4. The account is created successfully, and a confirmation message is displayed.
