@@ -1,0 +1,13 @@
+
+Card Serial: T-02
+Card Title: Admin Login
+User Role: Admin
+
+User Story:
+As an Admin, I want to log in using my registered email and password, so that I can securely access the admin dashboard and manage the system.
+
+Acceptance Criteria:
+1. Admin can enter email and password.
+2. Valid credentials open the admin dashboard.
+3. Invalid credentials display a clear error message.
+4. Users without admin access cannot open admin pages.
